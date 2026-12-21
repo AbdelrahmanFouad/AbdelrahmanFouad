@@ -109,27 +109,6 @@ Flask web app for fast column-level CSV/Excel dataset reconciliation with instan
   <strong>Specialized:</strong> YouTube CMS & Content ID · Anti-Piracy Systems · DDEX ERN 3.8.2 · Local Vision LLMs (LM Studio / Gemma) · EBU R128 Audio Mastering
 </p>
 
----
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=AbdelrahmanFouad&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelrahmanFouad&theme=tokyonight&hide_border=true&layout=compact&count_private=true" height="165" alt="Top Languages" />
-</div>
-
----
-
-## Contributions Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdelrahmanFouad/AbdelrahmanFouad/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdelrahmanFouad/AbdelrahmanFouad/output/github-snake.svg" />
-    <img alt="GitHub Contributions Snake" src="https://raw.githubusercontent.com/AbdelrahmanFouad/AbdelrahmanFouad/output/github-snake.svg" />
-  </picture>
-</div>
-
 <div align="center">
   <sub>Cairo, Egypt · Built for production reliability</sub>
 </div>
