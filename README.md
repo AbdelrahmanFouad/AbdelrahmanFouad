@@ -1,120 +1,109 @@
-<!-- Banner -->
 <div align="center">
   <h1>Abdelrahman Fouad</h1>
-  <h3>Senior Digital Operations Lead · Python Automation Architect · Audio Engineer</h3>
+  <p><strong>Automation Architect · Digital Operations Lead · Audio Engineer</strong></p>
   <p>
-    <a href="https://abdelrahmanfouad.github.io"><img src="https://img.shields.io/badge/Portfolio-abdelrahmanfouad.github.io-6c63ff?style=for-the-badge&logo=github" /></a>
-    <a href="mailto:abderhmana@gmail.com"><img src="https://img.shields.io/badge/Email-abderhmana@gmail.com-EA4335?style=for-the-badge&logo=gmail" /></a>
-    <a href="https://www.linkedin.com/in/abdelrahmanfouad"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+    <a href="https://abdelrahmanfouad.github.io"><img src="https://img.shields.io/badge/Portfolio-abdelrahmanfouad.github.io-18181B?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/abdelrahmanfouad"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:abderhmana@gmail.com"><img src="https://img.shields.io/badge/Email-abderhmana%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
 ---
 
-### 👋 About Me
+### About
 
-Senior Digital Operations Lead at **DigiSay** — one of the MENA region's top music distributors — where I architect Python tools that reduce manual operational workload by **90–200%**.
+Digital Operations Lead & Automation Architect at **DigiSay** (Cairo, Egypt). I design unattended production systems, API pipelines, and AI-vision tooling across music/media rights, anti-piracy, revenue analytics, and audio engineering — replacing manual operational workflows with reliable, low-cost Python automation.
 
-My work sits at the intersection of **music technology**, **data engineering**, and **AI automation**:
-
-- 🎵 **Music Distribution** — DDEX ERN 3.8.2 delivery pipelines for TikTok, YouTube, Facebook & more
-- 🤖 **Python Automation** — Proprietary tooling with Pandas, Playwright, Streamlit, and FFmpeg
-- 📊 **Revenue Analytics** — Complex DSP revenue analysis (Meta, TikTok, YouTube CMS)
-- 🔊 **Audio Engineering** — Professional mixing, mastering, and production (Cave Studios, Cairo)
+- **Anti-Piracy & Rights Enforcement** — Multi-platform verification engines, YouTube Content ID / Partner API pipelines, and local GPU Vision LLMs
+- **Operations & Media Pipelines** — FastAPI microservices, Playwright browser automation, SQLite WAL warehouses, FFmpeg, and DDEX ERN 3.8.2
+- **BI & Audio Engineering** — Workforce/revenue analytics dashboards and broadcast-grade loudness mastering (EBU R128)
 
 ---
 
-### 🚀 Featured Projects
+### Featured Public Projects
 
 <table>
 <tr>
 <td width="50%">
 
-#### [🧠 Excelerate — AI Data Analyst](https://github.com/AbdelrahmanFouad/SpreadsheetAI)
-Transform CSV/Excel data using **natural language** — powered by Gemini AI + PandasAI. Upload any dataset, ask questions in plain English, get transformed results.
+#### [telos-lang](https://github.com/AbdelrahmanFouad/telos-lang)
+Agent-native capability & actor programming language featuring zero ambient authority, flow-sensitive taint analysis, and WASI sandboxing.
 
-`Python` `Streamlit` `Gemini AI` `PandasAI`
-
-</td>
-<td width="50%">
-
-#### [📦 DDEX Delivery Toolkit](https://github.com/AbdelrahmanFouad/ddex-delivery-toolkit)
-1,000+ line Streamlit app generating **DDEX ERN 3.8.2** XML for TikTok, YouTube Content ID & Facebook. Handles bilingual Arabic/English metadata, Anghami & Fuga takedowns.
-
-`Python` `Streamlit` `DDEX` `XML`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-#### [📥 Media Batch Downloader](https://github.com/AbdelrahmanFouad/media-batch-downloader)
-Production-grade **parallel batch downloader** for YouTube, Facebook, Instagram Reels & Udio. Retry logic, multi-format output (MP3/FLAC/WAV), manifest tracking.
-
-`Python` `yt-dlp` `Playwright` `FFmpeg`
+`Python` `Compilers` `AI Agents` `WASM` `MCP`
 
 </td>
 <td width="50%">
 
-#### [🌐 SRT AI Translator](https://github.com/AbdelrahmanFouad/subtitle-editor)
-Subtitle editor + **English→Arabic AI translation** using Gemini with multi-key rotation, model fallback, and batch processing. Deployed on Streamlit Community Cloud.
+#### [vanilla-style](https://github.com/AbdelrahmanFouad/vanilla-style)
+Lightweight Vanilla ES6+ & Tailwind CSS dashboard component library, design system, and interactive showcase.
 
-`Python` `Streamlit` `Gemini AI`
+`HTML` `CSS` `Tailwind CSS` `JavaScript` `UI Systems`
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-#### [🗂️ Music Catalog Tools](https://github.com/AbdelrahmanFouad/music-catalog-tools)
-6-tool Python suite for music catalog ops: **DSP data transformer**, UPC/ISRC file organizer, DDEX packager, Anghami ID scraper, YouTube metadata enricher, FLAC duration extractor.
+#### [media-batch-downloader](https://github.com/AbdelrahmanFouad/media-batch-downloader)
+Parallel batch downloader for YouTube, Facebook & Udio with retry logic, manifest tracking, and multi-format audio output (MP3/FLAC/WAV).
 
-`Python` `Pandas` `Selenium` `FFmpeg`
+`Python` `yt-dlp` `FFmpeg` `Concurrency`
 
 </td>
 <td width="50%">
 
-#### [🔍 YouTube Asset Tools](https://github.com/AbdelrahmanFouad/youtube-asset-tools)
-Resolve YouTube Content ID **asset IDs to video URLs** via the YouTube Data API v3. Snippet-based confirmation, batch CSV processing, quota-aware rate limiting.
+#### [music-catalog-tools](https://github.com/AbdelrahmanFouad/music-catalog-tools)
+Python utilities for music catalog operations — UPC-based folder structuring, CSV encoding normalization, and audio metadata extraction.
 
-`Python` `YouTube API` `Requests`
+`Python` `Pandas` `FFmpeg` `DDEX`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+#### [youtube-asset-tools](https://github.com/AbdelrahmanFouad/youtube-asset-tools)
+Quota-aware YouTube Data API v3 utility resolving Content ID asset IDs to video URLs for catalog and rights teams.
+
+`Python` `YouTube API` `Data Pipelines`
+
+</td>
+<td width="50%">
+
+#### [csv-flask](https://github.com/AbdelrahmanFouad/csv-flask)
+Web app for fast column-level CSV/Excel dataset reconciliation with instant diff exports. Live on [Vercel](https://csv-flask.vercel.app).
+
+`Python` `Flask` `Pandas` `Vercel`
 
 </td>
 </tr>
 </table>
 
----
-
-### 🛠️ Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini%20AI-4285F4?style=flat-square&logo=google&logoColor=white)
-![Excel VBA](https://img.shields.io/badge/Excel%20VBA-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
-</div>
-
-**Specialized:** DDEX ERN 3.8.2 / XML Schema (XSD) · YouTube CMS / Content ID · TikTok · Spotify · Apple Music · Anghami · Ableton Live · FL Studio · iZotope RX
+**More public tools:** [AI-video-denoiser](https://github.com/AbdelrahmanFouad/AI-video-denoiser) (FFmpeg batch denoiser) · [vo-creator](https://github.com/AbdelrahmanFouad/vo-creator) (Gemini Flash TTS + EBU R128 mastering) · [apple-music-checker](https://github.com/AbdelrahmanFouad/apple-music-checker) (batch Apple Music link verification)
 
 ---
 
-### 📈 Stats
+### Selected Production Systems (Private)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdelrahmanFouad&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelrahmanFouad&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</div>
+- **Anti-Piracy Suite** — 6-platform live/takedown verification engine + post-owner account ID extractor + YouTube/TikTok discovery workbench powered by local quantized Vision LLMs (RTX 5080) with cloud failover
+- **YouTube Content ID & Catalog Automation** — Multi-token Partner API policy & label pipelines, daily bulk CMS report ingestion (9+ GB/day), and automated claim/rights reconciliation
+- **Executive Workforce & Revenue BI** — FastAPI + SQLite WAL intelligence dashboards with role-based auth and automated daily data syncs
 
 ---
 
-<div align="center">
-  <i>Cairo, Egypt 🇪🇬 · Open to international collaborations</i>
-</div>
+### Core Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
+</p>
+
+**Domain Focus:** YouTube CMS & Content ID · DDEX ERN 3.8.2 · Anti-Piracy Operations · Local Vision LLMs (LM Studio / Gemma) · Digital Audio & Loudness Mastering
